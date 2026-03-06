@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Un pequeño detalle 🌸</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top, #1a1a2e, #0f0f1a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    background: rgba(255,255,255,0.05);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(255,255,255,0.1);
+    max-width: 400px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff4e9b, #ff8fab);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ff8fab;
+}
+
+#mensaje {
+    opacity: 0;
+    margin-top: 20px;
+    transition: 1s;
+}
+
+.mostrar {
+    opacity: 1 !important;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Para alguien especial 🌸</h1>
+    <button onclick="mostrarMensaje()">Descubrir</button>
+    <p id="mensaje">
+        Feliz Día de la Mujer ✨<br><br>
+        Que nunca pierdas esa luz tan tuya,<br>
+        esa energía que cambia el ambiente 💫
+    </p>
+
+    <audio id="musica" src="cancion.mp3"></audio>
+</div>
+
+<script>
+function mostrarMensaje() {
+    document.getElementById("mensaje").classList.add("mostrar");
+    document.getElementById("musica").play();
+}
+</script>
+
+</body>
+</html>
